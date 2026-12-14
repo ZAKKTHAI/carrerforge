@@ -1,0 +1,104 @@
+
+# ==============================
+# Environment / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# ==============================
+# Node.js / React / Vite
+# ==============================
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+coverage/
+
+# ==============================
+# Rust / Tauri
+# ==============================
+target/
+src-tauri/target/
+src-tauri/gen/
+*.rs.bk
+
+# ==============================
+# Build artifacts
+# ==============================
+build/
+release/
+out/
+*.log
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# ==============================
+# IDE / Editor
+# ==============================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==============================
+# OS
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Local database
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# ==============================
+# Career Intelligence - Private Data
+# ==============================
+workspace/companies/*/documents/*
+workspace/companies/*/research/*
+workspace/companies/*/analysis/*
+workspace/profiles/*
+workspace/exports/*
+workspace/reports/*
+
+# Preserve directory structure
+!workspace/companies/.gitkeep
+!workspace/exports/.gitkeep
+!workspace/reports/.gitkeep
+
+# Personal information
+personal_profile.md
+personal_data/
+private_data/
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.bak
+*.old
+.cache/
+tmp/
+temp/
+
